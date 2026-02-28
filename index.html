@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghar Ka Khana | Premium Home-Cooked Delicacies</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Header / Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                Ghar Ka <span>Khana</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#menu" class="btn-primary">Order Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="reveal-text">Ghar ka zaiqa,<br><span>Ab har dil ki dharak.</span></h1>
+                <p class="reveal-text-delay">Experience the warmth of home-cooked meals, crafted with love and
+                    tradition, delivered with elegance.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn-secondary">Explore Menu</a>
+                    <a href="#contact" class="btn-outline">Talk to us</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="image-wrapper">
+                    <img src="images/hero_food_main.png" alt="Pure Home Cooked Food" class="parallax-img" id="hero-img">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Menu Section -->
+        <section id="menu" class="menu-section">
+            <div class="section-header">
+                <span class="subtitle">Our Signature Dishes</span>
+                <h2>Savor the Tradition</h2>
+            </div>
+            <div class="menu-grid">
+                <!-- Item 1 -->
+                <div class="menu-card reveal">
+                    <div class="card-img">
+                        <img src="images/sindhi_biryani.png" alt="Sindhi Biryani">
+                    </div>
+                    <div class="card-info">
+                        <h3>Sindhi Biryani</h3>
+                        <p>Fragrant basmati rice layered with spicy marinated meat and potatoes.</p>
+                        <div class="card-footer">
+                            <span class="price">Rs. 450</span>
+                            <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="menu-card reveal">
+                    <div class="card-img">
+                        <img src="images/chicken_karahi.png" alt="Chicken Karahi">
+                    </div>
+                    <div class="card-info">
+                        <h3>Chicken Karahi</h3>
+                        <p>Succulent chicken cooked in a traditional iron karahi with fresh ginger and coriander.</p>
+                        <div class="card-footer">
+                            <span class="price">Rs. 850</span>
+                            <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="menu-card reveal">
+                    <div class="card-img">
+                        <img src="images/kheer_dessert.png" alt="Badami Kheer">
+                    </div>
+                    <div class="card-info">
+                        <h3>Badami Kheer</h3>
+                        <p>Slow-cooked rice pudding enriched with cardamom, saffron, and almonds.</p>
+                        <div class="card-footer">
+                            <span class="price">Rs. 250</span>
+                            <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section id="about" class="about-section reveal">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="subtitle">Our Story</span>
+                    <h2>Ghar Ka Khana - Love in every bite</h2>
+                    <p>We started with a simple mission: to bring the authentic taste of homemade Pakistani cuisine to
+                        your table. Every dish is prepared in our home kitchen with the freshest ingredients,
+                        traditional spices, and a dash of motherly love.</p>
+                    <p>No preservatives, no mass-production. Just pure, hygienic, and soul-satisfying food that reminds
+                        you of home.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="number">100%</span>
+                        <span class="label">Homemade</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">50+</span>
+                        <span class="label">Daily Orders</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">4.9/5</span>
+                        <span class="label">User Rating</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials menu-section">
+            <div class="section-header">
+                <span class="subtitle">Wall of Love</span>
+                <h2>What our family says</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card reveal">
+                    <p>"The Biryani reminds me of my Nani's cooking. Absolutely authentic and delicious!"</p>
+                    <div class="user">
+                        <h4>Ahmed Khan</h4>
+                        <span>Valued Customer</span>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <p>"I order every day for my office lunch. It feels like I'm sitting at my own dining table."</p>
+                    <div class="user">
+                        <h4>Sara Ahmed</h4>
+                        <span>Regular User</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section reveal">
+            <div class="contact-container">
+                <div class="contact-header">
+                    <h2>Place Your Order</h2>
+                    <p>Contact us via WhatsApp or Phone to enjoy a fresh meal today.</p>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>+92 3XX XXXXXXX</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <p>WhatsApp: +92 3XX XXXXXXX</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>DHA Phase 6, Karachi, Pakistan</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">Ghar Ka <span>Khana</span></div>
+            <p>&copy; 2026 Ghar Ka Khana Industries. Made with ❤️ for your family.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
